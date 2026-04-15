@@ -31,5 +31,10 @@ https://stellar.expert/explorer/testnet/tx/242062e4374c1627678e32ca6debdc1d6f45f
 ### 2. Getting Updated List (Auto-increment logic)
 ![Get List](https://via.placeholder.com/600x200?text=Screenshot+of+Stellar+Contract+Invoke+Get+List)
 
+
+<img width="1365" height="727" alt="image" src="https://github.com/user-attachments/assets/cb8205f8-a75d-4440-8727-bd67c4751bfe" />
+
+<img width="1364" height="722" alt="image" src="https://github.com/user-attachments/assets/841855c7-9fe2-4182-ae1b-d003b27d156a" />
+
 ---
 *Built for Stellar Workshop Project.*
